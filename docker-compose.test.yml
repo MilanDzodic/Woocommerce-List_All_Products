@@ -3,7 +3,7 @@ version: '3.8'
 services:
   wiremock:
     image: wiremock/wiremock:latest
-    container_name: api-mock-server
+    container_name: api-mock-server-list-all-products
     ports:
       - "8080:8080"
     command: --global-response-templating --verbose
